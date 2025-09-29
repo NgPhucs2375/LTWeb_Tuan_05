@@ -1,0 +1,30 @@
+﻿@*@model List<B3.Models.ItemProduce>
+
+    <h2>Danh sách loại sản phẩm</h2>
+    <ul>
+        @foreach (var item in Model)
+        {
+            <li>
+                @Html.ActionLink(item.TenItemProduce, "ShowListDepenProduce", "Home", new { maLoai = item.MaItemProduce }, null)
+            </li>
+        }
+    </ul>*@
+
+
+@model List<B3.Models.ItemProduce>
+
+<h2>Danh sách loại</h2>
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>
+            @Html.ActionLink(
+                item.TenItemProduce,          // tên hiển thị
+                "ShowListDepenProduce",       // action
+                "Home",                       // controller
+                new { maLoai = item.MaItemProduce }, // TRUYỀN THAM SỐ
+                null
+            )
+        </li>
+    }
+</ul>

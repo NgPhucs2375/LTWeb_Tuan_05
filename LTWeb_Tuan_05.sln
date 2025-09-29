@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LTWeb_Tuan_05", "LTWeb_Tuan_05\LTWeb_Tuan_05.csproj", "{14372483-B9C5-4C0E-9D34-AD39061051A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "B3", "B3\B3.csproj", "{356398A1-7871-42F0-9E33-B986A559B122}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14372483-B9C5-4C0E-9D34-AD39061051A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14372483-B9C5-4C0E-9D34-AD39061051A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14372483-B9C5-4C0E-9D34-AD39061051A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14372483-B9C5-4C0E-9D34-AD39061051A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{356398A1-7871-42F0-9E33-B986A559B122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{356398A1-7871-42F0-9E33-B986A559B122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{356398A1-7871-42F0-9E33-B986A559B122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{356398A1-7871-42F0-9E33-B986A559B122}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

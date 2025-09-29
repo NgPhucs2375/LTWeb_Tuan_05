@@ -1,0 +1,30 @@
+﻿@model LTWeb_Tuan_05.Models.Phong
+
+@{
+    ViewBag.Title = "ChiTiet";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h2>ChiTiet</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Mã phòng</th>
+        <td>@Model.MaPhong</td>
+    </tr>
+    <tr>
+        <th>Tên phòng</th>
+        <td>@Model.TenPhong</td>
+    </tr>
+    <tr>
+        <th>Số nhân viên</th>
+        <td>@ViewBag.SoNhanVien</td>
+    </tr>
+    <tr>
+        <th>Xem danh sach nhan vien</th>
+        <td>
+            @Html.ActionLink("Xem nhân viên", "HienThiDSNVTheoP", "Home", new { maPhong = Model.MaPhong }, null);
+        </td>
+    </tr>
+</table>
+<p>@Html.ActionLink("Quay lại danh sách", "HienThiPhongBan")</p>
+
+

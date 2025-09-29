@@ -1,0 +1,63 @@
+﻿@model IEnumerable<LTWeb_Tuan_05.Models.Employee>
+
+@{
+    ViewBag.Title = "HienThiNhanVien";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>HienThiNhanVien</h2>
+
+<p>
+    @Html.ActionLink("Thêm nhân viên mới", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            Mã nhân viên
+            @Html.DisplayNameFor(model => model.MaNV)
+        </th>
+        <th>
+            Tên nhân viên
+            @Html.DisplayNameFor(model => model.Ten)
+        </th>
+        <th>
+            Giới tính
+            @Html.DisplayNameFor(model => model.Gioitinh)
+        </th>
+        <th>
+            Tỉnh / Thành phố
+            @Html.DisplayNameFor(model => model.Tinh)
+        </th>
+        <th>
+            Mã phòng
+            @Html.DisplayNameFor(model => model.Mapg)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.MaNV)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Ten)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Gioitinh)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Tinh)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Mapg)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+            @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+            @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+        </td>
+    </tr>
+}
+
+</table>

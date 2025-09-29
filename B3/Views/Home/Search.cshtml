@@ -1,0 +1,52 @@
+﻿@using System.Linq
+@model IEnumerable<B3.Models.Produce>
+
+
+@{
+    ViewBag.Title = "Search";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Search</h2>
+@using (Html.BeginForm("Search", "Home", FormMethod.Get))
+{
+    <input type="text" name="keyword" placeholder="Nhập tên sản phẩm" value="@Request["keyword"]" />
+    <input type="submit" value="SEARCH" />
+}
+
+@if (Model != null && Model.Any())
+{
+    <table class="table table-bordered">
+        <tr>
+            <th>Hình SP</th>
+            <th>MaSP</th>
+            <th>TenSP</th>
+            <th>DuongDan</th>
+            <th>Giá</th>
+            <th>Mô tả</th>
+            <th>MaLoai</th>
+        </tr>
+
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    <img src="~/Content/Images/@item.LinkProduce" alt="@item.NameProduce" style="width:50px;height:50px;" />
+                </td>
+                <td>@item.IdProduce</td>
+                <td>@item.NameProduce</td>
+                <td>@item.LinkProduce</td>
+                <td>@string.Format("{0:0,0}", item.Gia)</td>
+                <td>@item.MTProduce</td>
+                <td>@item.MaLoaiPr</td>
+            </tr>
+        }
+    </table>
+
+    <p><b>Tổng số sản phẩm: @ViewBag.Total</b></p>
+}
+else
+{
+    <p>Không tìm thấy sản phẩm nào.</p>
+}
